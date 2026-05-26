@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Toxx">
+  <rect width="128" height="128" rx="26" fill="#0b0f12"/>
+  <path d="M27 41h74v16H72v50H56V57H27V41Z" fill="#f3f6f1"/>
+  <path d="M36 85c15 13 41 13 56 0" fill="none" stroke="#50d8b7" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="43" cy="72" r="5" fill="#f1c35d"/>
+  <circle cx="85" cy="72" r="5" fill="#8fb7ff"/>
+</svg>

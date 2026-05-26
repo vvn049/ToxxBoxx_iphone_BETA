@@ -1,0 +1,19 @@
+{
+  "name": "Toxx iPhone Master",
+  "short_name": "Toxx",
+  "description": "Offline-first Toxx shell where the iPhone owns local memory.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f12",
+  "theme_color": "#0b0f12",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

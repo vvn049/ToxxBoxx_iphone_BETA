@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Toxx" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0b0f12" />
+    <title>Toxx iPhone Master</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <img class="brand-mark" src="./icon.svg" alt="" />
+          <div>
+            <p class="eyebrow">iPhone master</p>
+            <h1>Toxx</h1>
+          </div>
+        </div>
+        <button id="backupButton" class="icon-button" type="button" aria-label="Export memory">Export</button>
+      </header>
+
+      <section class="status-strip" aria-live="polite">
+        <div>
+          <span class="status-dot online" id="statusDot"></span>
+          <span id="nodeStatus">Local core online</span>
+        </div>
+        <div id="modelStatus">Runs on this iPhone. No PC node required.</div>
+      </section>
+
+      <section class="panel chat-panel" aria-label="Chat">
+        <div id="chatLog" class="chat-log"></div>
+        <div class="quick-row" aria-label="Quick commands">
+          <button type="button" data-prompt="what time is it">Time</button>
+          <button type="button" data-prompt="memory status">Memory</button>
+          <button type="button" data-prompt="backup reminder">Backup</button>
+        </div>
+        <form id="chatForm" class="composer">
+          <input id="chatInput" name="message" autocomplete="off" placeholder="Message Toxx" />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <section class="panel note-panel" aria-label="Local memory">
+        <form id="noteForm" class="note-form">
+          <input id="noteInput" name="note" autocomplete="off" placeholder="Remember this on my iPhone" />
+          <button type="submit">Save</button>
+        </form>
+      </section>
+
+      <section class="memory-band" aria-label="Recent memory">
+        <div class="section-head">
+          <h2>Memory</h2>
+          <span id="memoryCounts">0 notes</span>
+        </div>
+        <form id="searchForm" class="search-form">
+          <input id="searchInput" name="search" autocomplete="off" placeholder="Search local memory" />
+          <button type="submit">Search</button>
+        </form>
+        <div id="memoryList" class="memory-list"></div>
+      </section>
+
+      <section class="backup-band" aria-label="Backup and import">
+        <div class="section-head">
+          <h2>Backup</h2>
+          <span id="backupStatus">Phone is source of truth</span>
+        </div>
+        <div class="backup-controls">
+          <label class="check-row">
+            <input id="encryptExport" type="checkbox" />
+            <span>Encrypt export</span>
+          </label>
+          <input id="passphraseInput" type="password" autocomplete="current-password" placeholder="Optional export/import passphrase" />
+          <div class="backup-actions">
+            <button id="exportButton" type="button">Export JSON</button>
+            <label class="file-button">
+              Import JSON
+              <input id="importInput" type="file" accept="application/json,.json" />
+            </label>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
